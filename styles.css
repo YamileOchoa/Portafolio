@@ -1,0 +1,160 @@
+:root {
+  --bg: #0a0a12;
+  --card: #141420;
+  --border: #26263a;
+  --purple: #7c3aed;
+  --text: #e4e4e7;
+  --muted: #9ca3af;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAV */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+}
+
+.navbar a {
+  margin-left: 20px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: var(--purple);
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.hero span {
+  color: var(--purple);
+}
+
+.hero h2 {
+  color: var(--muted);
+}
+
+.badge {
+  border: 1px solid var(--border);
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 25px;
+}
+
+.primary {
+  background: var(--purple);
+  color: white;
+}
+
+.outline {
+  border: 1px solid var(--purple);
+  color: var(--purple);
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 60px;
+}
+
+/* SKILLS */
+.skills {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: var(--purple);
+}
+
+.tags span {
+  border: 1px solid var(--purple);
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin: 5px;
+  display: inline-block;
+}
+
+/* TIMELINE */
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.year {
+  background: var(--purple);
+  padding: 10px;
+  border-radius: 50%;
+  height: fit-content;
+}
+
+.content {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+/* PROJECTS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--purple);
+}
+
+/* CONTACT */
+#contact p {
+  margin-top: 10px;
+  color: var(--muted);
+}
